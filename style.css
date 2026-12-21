@@ -1,0 +1,9 @@
+/* 页面背景改为绿色 */
+body {
+    background-color: green;
+}
+
+/* h1 标题改为红色 */
+h1 {
+    color: red;
+}
